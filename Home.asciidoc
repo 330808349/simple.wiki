@@ -1,0 +1,9 @@
+function listenerName(ex) {
+	if (ex.keyCode == 13) {
+		doSearch();
+	}
+}
+ 
+$('#query_flightDate').keydown(listenerName);
+$('#query_flightNoTemp').keydown(listenerName);
+$('#query_departureAirport').keydown(listenerName);
